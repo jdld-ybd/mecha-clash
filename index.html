@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>像素机甲战争 - MECHA CLASH</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%231a1a2e' width='32' height='32'/><rect fill='%2300d4ff' x='10' y='2' width='12' height='8'/><rect fill='%2300d4ff' x='8' y='8' width='16' height='14'/><rect fill='%23ff0044' x='6' y='10' width='4' height='6'/><rect fill='%23ff0044' x='22' y='10' width='4' height='6'/><rect fill='%23ff0044' x='12' y='12' width='3' height='3'/><rect fill='%23ff0044' x='17' y='12' width='3' height='3'/><rect fill='%2300d4ff' x='10' y='22' width='5' height='8'/><rect fill='%2300d4ff' x='17' y='22' width='5' height='8'/></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas" width="960" height="540"></canvas>
+        <div id="mobile-controls">
+            <div id="dpad-container">
+                <button class="mobile-btn" id="btn-left">◀</button>
+                <button class="mobile-btn" id="btn-right">▶</button>
+            </div>
+            <button class="mobile-btn jump-btn" id="btn-jump">▲</button>
+            <div id="action-buttons">
+                <button class="mobile-btn attack-btn" id="btn-attack">⚔</button>
+                <button class="mobile-btn defend-btn" id="btn-defend">🛡</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
